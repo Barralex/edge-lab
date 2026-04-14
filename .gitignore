@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# uv
+.uv/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning artifacts (too heavy for git)
+datasets/
+data/
+models/
+weights/
+*.pt
+*.pth
+*.onnx
+*.mlmodel
+*.mlpackage
+*.engine
+*.tflite
+*.h5
+runs/
+
+# Captured media (detection frames / recordings)
+captures/
+events/
+recordings/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.avi
+*.mkv
+# exception: doc assets can be whitelisted if needed
+# !docs/**/*.png
+# !docs/**/*.jpg
+
+# Secrets / local config
+.env
+.env.local
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
