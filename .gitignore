@@ -74,3 +74,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Local-only project context (not for public repo)
+CLAUDE.md
+.claude/

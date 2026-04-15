@@ -1,30 +1,16 @@
-# edge-vision-lab
+# edge-lab
 
-Personal lab to learn computer vision and edge AI from scratch, with the long-term goal of building an intelligent home security system.
+> *A hands-on playground for feeding ML models — one experiment at a time.*
 
-## Structure
+Pick any folder, feed it data, fine-tune a model, watch it run
+in real time. Each experiment is a standalone project: its own
+venv, its own dataset, its own CLI. The repo grows as new ideas
+hit the bench.
 
-The repo is organized as a **ladder of projects**. Each step lives in its own subfolder under `steps/`, with its own README and its own code. Every step teaches a concrete piece of the stack and unlocks the next one.
+## Experiments
 
-```
-steps/
-├── 01-hello-yolo/       # Live detection on the webcam with YOLOv8
-├── 02-ip-camera/        # Capture from IP camera + event persistence
-├── 03-edge-jetson/      # Same pipeline running on a Jetson Orin Nano
-├── 04-retraining/       # Fine-tuning with custom images
-└── 05-minimal-system/   # Alerts + storage + dashboard
-```
+| # | Project         | What you learn                               |
+|---|-----------------|----------------------------------------------|
+| 1 | 01-yolo-basics  | Real-time YOLOv8 on macOS + custom fine-tune |
 
-## Starting hardware
-
-- MacBook Air M3, 8 GB RAM, macOS 26
-- Built-in FaceTime HD webcam
-- iPhone as an additional camera (Continuity Camera)
-
-Extra hardware is added only when a step needs it (external SSD, IP cameras, Jetson).
-
-## Philosophy
-
-- Every step is a self-contained project that can be shown off on its own.
-- YAGNI: nothing is built until the current step actually needs it.
-- Heavy storage and training are pushed to external services (USB-C SSD, Google Colab) when the Mac can't keep up.
+More coming soon.

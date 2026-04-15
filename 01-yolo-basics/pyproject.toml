@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "edge-vision-lab"
+version = "0.1.0"
+description = "Personal lab for computer vision and edge AI, heading toward a real home security system."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python>=4.9",
+    "ultralytics>=8.3",
+    "rich>=13.7",
+    "questionary>=2.0",
+    "pyobjc-framework-AVFoundation>=10.0; sys_platform == 'darwin'",
+]
+
+[project.scripts]
+lab = "edge_vision_lab.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/edge_vision_lab"]
